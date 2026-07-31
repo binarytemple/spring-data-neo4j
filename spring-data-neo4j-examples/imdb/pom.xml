@@ -7,7 +7,7 @@
   <version>2.2.0.BUILD-SNAPSHOT</version>
   <name>imdb</name>
   <properties>
-    <spring.version>3.0.7.RELEASE</spring.version>
+    <spring.version>6.2.19</spring.version>
     <aspectj.version>1.6.12</aspectj.version>
     <slf4j.version>1.6.1</slf4j.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -73,7 +73,7 @@
     <dependency>
       <groupId>junit</groupId>
       <artifactId>junit</artifactId>
-      <version>4.8.1</version>
+      <version>4.13.1</version>
       <scope>test</scope>
     </dependency>
     <dependency>
@@ -183,7 +183,7 @@
     <dependency>
       <groupId>org.hibernate</groupId>
       <artifactId>hibernate-validator</artifactId>
-      <version>4.0.2.GA</version>
+      <version>6.2.0.Final</version>
       <exclusions>
         <exclusion>
           <groupId>javax.xml.bind</groupId>
